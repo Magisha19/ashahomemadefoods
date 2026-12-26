@@ -1,0 +1,43 @@
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.secret
+*.credentials
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies and local environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Logs, caches, temporary files, and test output
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+.cache/
+.playwright/
+.playwright-mcp/
+playwright-report/
+test-results/
+coverage/
+tmp/
+temp/
+
+# Local editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated build output
+dist/
+build/
